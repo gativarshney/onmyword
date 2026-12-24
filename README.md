@@ -6,6 +6,8 @@ OnMyWord is a promise ledger for voice AI agents. When an agent on a phone call
 says "I'll call you back at 5" or "your booking is confirmed", that is a
 promise, and OnMyWord will make sure it is kept.
 
+Landing page: https://onmyword.vercel.app
+
 ## What it will do
 
 - Detect promises an agent makes during a call
