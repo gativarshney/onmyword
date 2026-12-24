@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OnMyWord: every promise a voice agent makes, kept</title>
+  <meta name="description" content="OnMyWord is a promise ledger for voice AI agents. It will record what an agent promises on a call and make sure it is kept. Status: planned.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://onmyword.vercel.app/">
+  <meta property="og:title" content="OnMyWord">
+  <meta property="og:description" content="Every promise a voice agent makes, kept. A promise ledger for voice AI agents. Status: planned.">
+  <meta name="theme-color" content="#10131c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2310131c'/%3E%3Cpath d='M7 24h18' stroke='%233a4259' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M8 15l5.5 5.5L24 9' fill='none' stroke='%23f0b548' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1 class="wordmark">OnMyWord</h1>
+      <p class="tagline">Every promise a voice agent makes, kept.</p>
+    </header>
+
+    <figure class="demo" role="img" aria-label="Illustration: an agent says “I'll call you back at 5.” The sentence becomes a line in a ledger, due at 17:00, and the line is ticked as kept.">
+      <div aria-hidden="true">
+        <p class="spoken">
+          <span class="wave"><i></i><i></i><i></i><i></i><i></i></span>
+          <q>I&rsquo;ll call you back at 5.</q>
+        </p>
+        <div class="ledger">
+          <div class="entry">
+            <span class="when">17:00</span>
+            <span class="what">Call the caller back</span>
+            <span class="state"><span class="owed">owed</span><span class="kept">kept</span></span>
+            <svg class="tick" viewBox="0 0 24 24" width="24" height="24"><path d="M4 12.5l5 5L20 6.5" pathLength="1"/></svg>
+          </div>
+          <div class="blank"></div>
+          <div class="blank"></div>
+        </div>
+      </div>
+    </figure>
+
+    <section class="about" aria-label="About OnMyWord">
+      <p>OnMyWord is a promise ledger for voice AI agents. When an agent on a phone call says &ldquo;I&rsquo;ll call you back at 5&rdquo; or &ldquo;your booking is confirmed&rdquo;, it has made a promise.</p>
+      <p>OnMyWord will write that promise down and see that it is kept, even if the caller interrupts or the call drops midway.</p>
+      <p class="status"><strong>Status: planned.</strong> Nothing is built yet.</p>
+      <p><a href="https://github.com/gativarshney/onmyword">Follow the project on GitHub</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Gati Varshney. MIT licensed.</p>
+  </footer>
+</body>
+</html>
